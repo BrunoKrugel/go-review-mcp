@@ -4,7 +4,7 @@ go 1.26.2
 
 require (
 	github.com/mark3labs/mcp-go v0.48.0
-	golang.org/x/text v0.36.0
+	golang.org/x/text v0.39.0
 )
 
 require (
